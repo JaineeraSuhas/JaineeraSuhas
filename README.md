@@ -30,10 +30,7 @@ const suhas = {
 
 ### `~/stats`
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JaineeraSuhas&hide_border=false&background=07004f&border=1500e1&stroke=1500e1&ring=8f85ff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4cfff&sideLabels=d4cfff&dates=b3aaff" height="175" alt="GitHub streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JaineeraSuhas&layout=compact&langs_count=6&card_width=380&bg_color=07004f&title_color=ffffff&text_color=d4cfff&icon_color=8f85ff&border_color=1500e1" height="175" alt="Top languages" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=JaineeraSuhas&layout=compact&langs_count=8&card_width=830&hide_title=false&bg_color=07004f&title_color=ffffff&text_color=d4cfff&icon_color=8f85ff&border_color=1500e1" width="100%" alt="Top languages" />
 
 ### `~/contact`
 
