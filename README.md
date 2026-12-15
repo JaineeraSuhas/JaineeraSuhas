@@ -6,40 +6,30 @@
   <a href="https://jaineera.dev" target="_blank"><img src="https://img.shields.io/static/v1?message=jaineera.dev&logo=googlechrome&label=portfolio&color=1500e1&logoColor=white&labelColor=0a0070&style=for-the-badge" height="30" alt="portfolio" /></a>
 </p>
 
-### `~/about.ts`
-
 ```ts
 const suhas = {
-  alias:    "WHYNOTMEIN",
-  role:     "AI engineer & full-stack developer",
-  based:    "Bengaluru, India",
-  studying: "B.E. Information Science, Atria Institute of Technology (2023 - 2027)",
-  research: "ASV, a silent-speech wearable (paper accepted at ICRFCS 2027)",
-  shipped:  "a campus carpool platform used by 200+ students",
-  openTo:   ["internships", "full-time roles"],
-  reach:    "suhasjaineera@gmail.com",
-} as const;
+  role: "AI engineer & full-stack developer",
+  based: "Bengaluru, India",
+  openTo: "internships & full-time roles",
+};
 ```
 
 ### `~/stack`
 
 <table>
-<tr><td><code>ai / ml</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="26" alt="Python" title="Python" />&nbsp;&nbsp;<sub>ML&nbsp;·&nbsp;NLP&nbsp;·&nbsp;CV&nbsp;·&nbsp;LLMs&nbsp;·&nbsp;RAG</sub></td></tr>
-<tr><td><code>frontend</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="26" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="26" alt="React" title="React" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="26" alt="Next.js" title="Next.js" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="26" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="26" alt="HTML5" title="HTML5" /></td></tr>
-<tr><td><code>backend</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="26" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/ffffff"><img src="https://cdn.simpleicons.org/flask/181717" height="26" alt="Flask" title="Flask" /></picture>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="26" alt="Node.js" title="Node.js" /></td></tr>
-<tr><td><code>data</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" height="26" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="26" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="26" alt="Supabase" title="Supabase" /></td></tr>
-<tr><td><code>cloud</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" height="26" alt="AWS" title="AWS" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="26" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff"><img src="https://cdn.simpleicons.org/vercel/181717" height="26" alt="Vercel" title="Vercel" /></picture>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" height="26" alt="Docker" title="Docker" /></td></tr>
-<tr><td><code>embedded</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-plain.svg" height="26" alt="C++" title="C++" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="26" alt="C" title="C" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="26" alt="Arduino" title="Arduino" />&nbsp;&nbsp;<sub>ESP32&nbsp;·&nbsp;FreeRTOS&nbsp;·&nbsp;IoT</sub></td></tr>
-<tr><td><code>tools</code></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" height="26" alt="Git" title="Git" />&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" height="26" alt="GitHub" title="GitHub" /></picture>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="26" alt="Linux" title="Linux" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-plain.svg" height="26" alt="VS Code" title="VS Code" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="26" alt="Canva" title="Canva" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="26" alt="After Effects" title="After Effects" /></td></tr>
+<tr><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/python.svg" height="34" alt="Python" /><br/><sub>Python</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/typescript.svg" height="34" alt="TypeScript" /><br/><sub>TypeScript</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/javascript.svg" height="34" alt="JavaScript" /><br/><sub>JavaScript</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/cplusplus.svg" height="34" alt="C++" /><br/><sub>C++</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/openjdk.svg" height="34" alt="Java" /><br/><sub>Java</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/html5.svg" height="34" alt="HTML5" /><br/><sub>HTML5</sub></td></tr>
+<tr><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/react.svg" height="34" alt="React" /><br/><sub>React</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/nextdotjs.svg" height="34" alt="Next.js" /><br/><sub>Next.js</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/tailwindcss.svg" height="34" alt="Tailwind" /><br/><sub>Tailwind</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/nodedotjs.svg" height="34" alt="Node.js" /><br/><sub>Node.js</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/fastapi.svg" height="34" alt="FastAPI" /><br/><sub>FastAPI</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/flask.svg" height="34" alt="Flask" /><br/><sub>Flask</sub></td></tr>
+<tr><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/postgresql.svg" height="34" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/mongodb.svg" height="34" alt="MongoDB" /><br/><sub>MongoDB</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/supabase.svg" height="34" alt="Supabase" /><br/><sub>Supabase</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/tensorflow.svg" height="34" alt="TensorFlow" /><br/><sub>TensorFlow</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/scikitlearn.svg" height="34" alt="scikit-learn" /><br/><sub>scikit-learn</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/threedotjs.svg" height="34" alt="Three.js" /><br/><sub>Three.js</sub></td></tr>
+<tr><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/amazonwebservices.svg" height="34" alt="AWS" /><br/><sub>AWS</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/googlecloud.svg" height="34" alt="Google Cloud" /><br/><sub>Google Cloud</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/vercel.svg" height="34" alt="Vercel" /><br/><sub>Vercel</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/docker.svg" height="34" alt="Docker" /><br/><sub>Docker</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/git.svg" height="34" alt="Git" /><br/><sub>Git</sub></td><td align="center" width="16%"><img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/main/assets/icons/arduino.svg" height="34" alt="Arduino" /><br/><sub>Arduino</sub></td></tr>
 </table>
 
 ### `~/projects`
 
 | `name` | `about` | `links` |
 |---|---|---|
-| **ASV** | Sub-$25 wearable that recognises silently mouthed words from jaw-muscle (sEMG) signals, using an ESP32 and ML. | [code](https://github.com/JaineeraSuhas/ASV) · [demo](https://asvdemo.vercel.app) |
-| **Whimsy** | Photo gallery that finds faces in your browser, groups them into people and lets you explore on an infinite canvas or in 3D. | [code](https://github.com/JaineeraSuhas/whimsy) · [live](https://whimsyyy.vercel.app) |
-| **IDCFSS** | Automated data cleaning and feature selection: an ML pipeline optimisation platform. | [code](https://github.com/JaineeraSuhas/projectml) |
+| **ASV** | Sub-$25 wearable that reads silently mouthed words from jaw-muscle signals. | [code](https://github.com/JaineeraSuhas/ASV) · [demo](https://asvdemo.vercel.app) |
+| **Whimsy** | Photo gallery that finds faces in your browser and groups them into people. | [code](https://github.com/JaineeraSuhas/whimsy) · [live](https://whimsyyy.vercel.app) |
+| **IDCFSS** | Automated data cleaning and feature selection for ML pipelines. | [code](https://github.com/JaineeraSuhas/projectml) |
 
 ### `~/stats`
 
@@ -64,5 +54,3 @@ const suhas = {
 </td>
 </tr>
 </table>
-
-<p align="center"><sub><code>$ exit</code> · thanks for stopping by :)</sub></p>
