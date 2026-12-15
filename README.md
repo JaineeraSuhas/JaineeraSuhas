@@ -32,6 +32,8 @@ const suhas = {
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JaineeraSuhas&layout=compact&langs_count=8&card_width=830&hide_title=false&bg_color=07004f&title_color=ffffff&text_color=d4cfff&icon_color=8f85ff&border_color=1500e1" width="100%" alt="Top languages" />
 
+<img src="https://raw.githubusercontent.com/JaineeraSuhas/JaineeraSuhas/output/snake-dark.svg" width="100%" alt="Contribution snake" />
+
 ### `~/contact`
 
 <table>
