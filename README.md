@@ -44,6 +44,7 @@ const suhas = {
 <a href="https://linkedin.com/in/suhas-jaineera" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" /></a>
 <a href="https://instagram.com/suhas.jaineera/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Instagram" /></a>
 <a href="mailto:suhasjaineera@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Gmail" /></a>
+<a href="mailto:suhasjaineera@outlook.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoftoutlook&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Outlook" /></a>
 <br/>
 <a href="https://discord.com/users/853997715939262494/" target="_blank"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Discord" /></a>
 <a href="https://dev.to/suhas_jaineera_1f3bdbd0d4" target="_blank"><img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="dev.to" /></a>
