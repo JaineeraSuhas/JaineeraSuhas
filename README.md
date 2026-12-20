@@ -24,7 +24,7 @@ const suhas = {
 
 | `name` | `about` | `links` |
 |---|---|---|
-| **ASV** | Sub-$25 wearable that reads silently mouthed words from jaw-muscle signals. | [code](https://github.com/JaineeraSuhas/ASV) · [demo](https://asvdemo.vercel.app) |
+| **ASV** | Sub-$25 wearable that reads silently mouthed words from jaw-muscle signals. | [code](https://github.com/JaineeraSuhas/ASV-new) · [demo](https://asvdemo.vercel.app) |
 | **Whimsy** | Photo gallery that finds faces in your browser and groups them into people. | [code](https://github.com/JaineeraSuhas/whimsy) · [live](https://whimsyyy.vercel.app) |
 | **IDCFSS** | Automated data cleaning and feature selection for ML pipelines. | [code](https://github.com/JaineeraSuhas/projectml) · [live](https://idcfss.vercel.app) |
 | **HealthFit AI** | Free health checks and guidance in English, Hindi and Kannada. PyTorch and WHO sources. | [code](https://github.com/JaineeraSuhas/wellwise-ai-guide) · [live](https://wellwise-ai-guide.onrender.com) |
