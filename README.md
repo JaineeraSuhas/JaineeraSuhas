@@ -42,7 +42,7 @@ const suhas = {
 <tr>
 <td><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGtwY3IwdG1qZ2hpNmpmbmQ4NzZvMDB3OW1wZDh1dHk1dDM1OWcycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/O5CxyX0bT7y0xYC4RY/giphy.webp" height="120" alt="" /></td>
 <td>
-<a href="https://linkedin.com/in/suhas-jaineera-7481b4330" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/suhasjaineera" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" /></a>
 <a href="https://instagram.com/suhas.jaineera/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Instagram" /></a>
 <a href="mailto:suhasjaineera@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=1500e1&logoColor=white&style=for-the-badge" height="28" alt="Gmail" /></a>
 <br/>
